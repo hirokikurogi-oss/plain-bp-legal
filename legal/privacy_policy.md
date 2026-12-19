@@ -1,6 +1,6 @@
 # プライバシーポリシー / Privacy Policy
 
-最終更新日: 2026年12月5日
+最終更新日: 2026年12月19日
 
 ## 日本語
 
@@ -45,9 +45,19 @@
 
 本アプリは、表示する言語、日本向けの表示（特定商取引法に基づく表記へのリンクなど）、PDF の用紙サイズ、時刻の表示、記録の日付と区分、リマインダーの時刻を決めるために、端末の地域・言語・タイムゾーン・時刻表示の設定を端末内で読み取ります。この情報は外部に送信しません。
 
-本アプリは、ヘルスケア（HealthKit）のデータを読み書きしません。カメラ・マイク・位置情報も使いません。
+本アプリは、カメラ・マイク・位置情報を使いません。ヘルスケア（HealthKit）の扱いは次の「ヘルスケアからの読み込み」のとおりです。
 
-### 7. 端末内のデータの扱い・保存期間・削除
+### 7. ヘルスケアからの読み込み
+
+設定画面で「ヘルスケアから読み込む」をオンにし、iOS の画面で読み取りを許可した場合に限り、本アプリはヘルスケア（HealthKit）から次のデータを読み取ります。オンにしなければ、ヘルスケアには一切アクセスしません。
+
+- **読み取るもの**: 血圧（最高・最低）と、その測定日時、記録元のアプリ。脈拍は、血圧と同じ記録元のアプリが同じ時刻の前後に保存した心拍数だけを読み取ります。
+- **使い道**: 読み取った血圧と脈拍を、利用者が選んだ人の記録として本アプリに加えるためだけに使います。同じデータを二重に取り込まないよう、取り込んだデータの識別番号を端末内に保存します。
+- **書き込み**: 本アプリはヘルスケアにデータを書き込みません。本アプリで手入力した記録も、ヘルスケアには送りません。
+- **送信・共有**: ヘルスケアから読み取ったデータは、当方のサーバーその他の外部サーバーに送信しません。広告・マーケティング・解析に使うことはなく、第三者に提供・販売することもありません。
+- **止めるとき**: 設定画面でオフにすると、それ以降は読み込みません。ヘルスケアへのアクセス自体は、iOS の「設定」› ヘルスケア › データアクセスとデバイス で取り消せます。取り込み済みの記録は本アプリの記録として残り、ほかの記録と同じく1件ずつ削除できます。削除した記録をもう一度取り込むことはありません。
+
+### 8. 端末内のデータの扱い・保存期間・削除
 
 - 血圧の記録は、利用者が削除するまで端末内に保存されます。記録はアプリ内で1件ずつ削除できます。記録する人は削除できませんが、名前は設定画面でいつでも変更できます。人の名前を含むすべてのデータを消すには、本アプリをアンインストールしてください。無料のままでも、当方が記録を消すことはありません。
 - 本アプリは、記録を iCloud などのクラウドに保存しません。ただし、iPhone／iPad の iCloud バックアップ（iOS の機能）が有効な場合、記録を含む本アプリのデータが、利用者の設定に従って端末のバックアップに含まれます。iCloud バックアップの内容は、iOS の設定から管理・削除できます。
@@ -55,21 +65,21 @@
 - 当方は利用者の記録を保有していないため、当方に記録の削除を依頼いただく必要はありません。
 - 端末の紛失・故障・初期化、本アプリのアンインストール等により、記録が失われることがあります。本アプリには、書き出したファイルから記録を読み込み直す機能はありません。機種変更のときは、iCloud バックアップからの復元やクイックスタートなど、iOS の機能で本アプリのデータを移してください。
 
-### 8. 子どものプライバシー
+### 9. 子どものプライバシー
 
 本アプリは13歳未満の子どもを対象としておらず、13歳未満の子どもの個人情報を意図的に取得することもありません。お問い合わせメールで子どもの個人情報を受け取ったことが分かった場合は、速やかに削除します。Pro の購入には、未成年の方は親権者など法定代理人の同意が必要です。
 
-### 9. 米国の州法（消費者の健康データ）について
+### 10. 米国の州法（消費者の健康データ）について
 
-ワシントン州 My Health My Data Act などの州法に関して：利用者が入力した血圧・脈拍・メモ・人の名前は、端末内でのみ処理され、当方を含む誰にも送信されません。当方は、消費者の健康データを取得・共有・販売しません。
+ワシントン州 My Health My Data Act などの州法に関して：利用者が入力した、またはヘルスケアから取り込んだ血圧・脈拍と、メモ・人の名前は、端末内でのみ処理され、当方を含む誰にも送信されません。当方は、消費者の健康データを取得・共有・販売しません。
 
-### 10. お問い合わせ・事業者
+### 11. お問い合わせ・事業者
 
 - 事業者・個人情報の取り扱いの責任者: 黒木広季（屋号: HK Work）
 - 住所: 請求があった場合、電子メールにて遅滞なく開示します
 - メールアドレス: hiroki.kurogi@hk-work.com
 
-### 11. 本ポリシーの改定
+### 12. 本ポリシーの改定
 
 法令の変更や機能の追加に伴い、本ポリシーを改定することがあります。重要な変更は、アプリ内または本ページでお知らせします。
 
@@ -84,9 +94,10 @@
 - **Notifications**: The daily reminder is a local notification scheduled on your device. No network connection is used, notifications never show your readings, and you can turn it off in Settings at any time.
 - **Sharing and where files go**: If you share a PDF or CSV by email or message, or save it to iCloud Drive or similar, that is your own action and outside this policy. A PDF contains the person's name, the period, averages, a chart, readings and notes. A CSV contains readings, dates and times, and notes, and its file name includes the person's name. Neither is encrypted. Check the recipient before sharing.
 - **Ads, tracking, analytics**: The App shows no ads and includes no advertising, analytics or crash-reporting SDKs. We do not track you, and we do not sell personal information or share it for advertising.
-- **Device settings**: The App reads your device's region, language, time zone and clock format settings, on the device only, to choose the display language, whether to show Japan-specific items (such as the link to the Japanese commercial disclosure), the PDF paper size, the time format, the date and slot of each reading, and the reminder time. This is not sent anywhere. The App does not read or write Apple Health (HealthKit) data and does not use the camera, microphone or location.
+- **Device settings**: The App reads your device's region, language, time zone and clock format settings, on the device only, to choose the display language, whether to show Japan-specific items (such as the link to the Japanese commercial disclosure), the PDF paper size, the time format, the date and slot of each reading, and the reminder time. This is not sent anywhere. The App does not use the camera, microphone or location. For Apple Health, see "Apple Health" below.
+- **Apple Health**: Only if you turn on "Import from Apple Health" in Settings and allow access in the iOS permission screen, the App reads from Apple Health (HealthKit): blood pressure (systolic and diastolic) with its date, time and source app, and heart rate saved by the same source app around the same time, used as pulse. If you leave it off, the App never accesses Apple Health. The App uses this data only to add readings to the person you choose, and stores the IDs of imported samples on your device so nothing is imported twice. The App never writes to Apple Health, and readings you enter by hand are not sent there. Data read from Apple Health is never sent to our servers or any other external server, is never used for advertising, marketing or analytics, and is never shared with or sold to third parties. Turning the switch off stops further imports; you can revoke access in iOS Settings › Health › Data Access & Devices. Imported readings stay in the App like any other reading and can be deleted one by one; a deleted reading is not imported again.
 - **Retention and deletion**: Readings stay on your device until you delete them. You can delete readings one by one in the App. People cannot be deleted, but you can rename them in Settings at any time. To remove all data, including people's names, delete the App. We never delete your records, even if you stay on the free version. The App does not store your records in iCloud or any other cloud service. However, if iCloud Backup (an iOS feature) is on, the App's data is included in your device backup according to your settings; you can manage or delete it in iOS Settings. Exported PDFs and CSVs are yours to manage and delete. We hold none of your records, so you do not need to ask us to delete them. Data can be lost if a device is lost or reset, or if the App is deleted. The App cannot import records back from exported files; when changing devices, move the App's data with iOS features such as restoring from iCloud Backup or Quick Start.
 - **Children**: The App is not directed at children under 13, and we do not knowingly collect personal information from them. If we learn that an email contains a child's personal information, we delete it promptly. Minors need the consent of a parent or legal guardian to buy Pro.
 - **Changes**: We may update this policy; important changes will be announced in the App or on this page.
-- **US state consumer health data laws (such as Washington's My Health My Data Act and Nevada SB 370)**: Readings, pulse, notes and people's names you enter are consumer health data. They are created by you, processed only on your device, and never sent to us or anyone else. We do not collect, share or sell consumer health data. You can delete it at any time as described under "Retention and deletion".
+- **US state consumer health data laws (such as Washington's My Health My Data Act and Nevada SB 370)**: Readings and pulse you enter or import from Apple Health, notes and people's names are consumer health data. They are created by you or by apps you chose to save to Apple Health, processed only on your device, and never sent to us or anyone else. We do not collect, share or sell consumer health data. You can delete it at any time as described under "Retention and deletion".
 - **Contact and controller**: Hiroki Kurogi (HK Work), who is also responsible for personal information. Our postal address is available by email on request. Email: hiroki.kurogi@hk-work.com
